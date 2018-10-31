@@ -9,12 +9,12 @@ $ git clone --recursive git@github.com:tic80hackathon/TIC-80.git
 
 brewでいろいろ入れたけど、何が必要かわからなくなったので、試した人が追加してください
 
-MacOSネイティブのBuild
+MacOSネイティブのビルド
 ```
 make macosx
 open bin/tic80.app
 ```
-wasmのBuildにemscriptenが必要
+wasmのビルドにemscriptenが必要
 emscriptenの準備
 ```
 git clone https://github.com/juj/emsdk.git
