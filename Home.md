@@ -28,7 +28,7 @@ source ./emsdk_env.sh
 ```
 make wasm
 cd build/html
-python -m SimpleHTTPServer　#ブラウザでアクセスるると表示される
+python -m SimpleHTTPServer　#ブラウザでアクセスすると表示される
 ```
 
 index.htmlの
