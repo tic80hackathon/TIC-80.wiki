@@ -2,7 +2,7 @@
 https://github.com/nesbox/TIC-80/wiki
 
 # Getting Started
-masterは今 wasm　がぶっ壊れてるのでstableブランチを使います。masterはCMakeに移行中ですが、stableはまだのMakefile
+masterは今 wasm　がぶっ壊れてるのでstableブランチを使います。masterはCMakeに移行中ですが、stableはまだMakefile
 ```
 $ git clone --recursive git@github.com:tic80hackathon/TIC-80.git
 ```
