@@ -17,7 +17,7 @@ open bin/tic80.app
 wasmのBuildにemscriptenが必要
 emscriptenの準備
 ```
-https://github.com/juj/emsdk.git
+git clone https://github.com/juj/emsdk.git
 cd emsdk
 ./emsdk install latest #時間がかかる
 ./emsdk activate latest
