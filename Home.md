@@ -37,7 +37,8 @@ index.htmlの
 　　　　　　　　var Module = {canvas: document.getElementById('canvas')};
 </script>
 ```
-の部分にargumentsを付け足すとticを読み込んで起動する。(ダウンロード機能はすでにあった)
+build/htmlに任意のticを置いて
+以下のようにargumentsを付け足すとticを読み込んで起動する。(ダウンロード機能はすでにあった)
 ```
 <script type="text/javascript"　
 　　　　　　　　var Module = {canvas: document.getElementById('canvas')
