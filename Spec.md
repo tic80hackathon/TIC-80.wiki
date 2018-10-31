@@ -1,6 +1,6 @@
 # Client Spec
 
-## コンソールでuploadする機能
+## call upload api in console 
 
 ## virtual pad を表示する機能
 
