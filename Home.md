@@ -12,7 +12,7 @@ brewでいろいろ入れたけど、何が必要かわからなくなったの�
 MacOSネイティブのビルド
 ```
 make macosx
-open bin/tic80.app
+./bin/tic80
 ```
 wasmのビルドにemscriptenが必要
 emscriptenの準備
