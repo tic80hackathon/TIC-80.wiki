@@ -31,7 +31,7 @@ cd build/html
 python -m SimpleHTTPServer　#ブラウザでアクセスすると表示される
 ```
 
-index.htmlの
+index.htmlの部分を修正する
 ```
 <script type="text/javascript"　
 　　　　　　　　var Module = {canvas: document.getElementById('canvas')};
