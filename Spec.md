@@ -4,7 +4,7 @@
 
 ## virtual pad を表示する機能
 
-## androidに実装されてリル virtual keyboard を表示する機能
+## androidに実装されている virtual keyboard を表示する機能
 
 # Server(+Bot) Spec
 
